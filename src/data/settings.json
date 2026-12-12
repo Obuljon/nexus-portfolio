@@ -1,0 +1,20 @@
+{
+  "defaultLocale": "en",
+  "locales": [
+    "en",
+    "ru",
+    "uz"
+  ],
+  "defaultTheme": "system",
+  "themes": [
+    "dark",
+    "light",
+    "system"
+  ],
+  "motion": "minimal",
+  "customCursor": true,
+  "sound": false,
+  "features": {
+    "creativeLab": true
+  }
+}

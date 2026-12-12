@@ -1,0 +1,199 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "skills": "Skills",
+    "stack": "Stack",
+    "experience": "Experience",
+    "projects": "Projects",
+    "education": "Education",
+    "lab": "Creative Lab",
+    "resume": "Resume",
+    "contact": "Contact",
+    "menu": "Open navigation",
+    "close": "Close navigation",
+    "skip": "Skip to content"
+  },
+  "actions": {
+    "explore": "Explore selected work",
+    "contact": "Start a conversation",
+    "viewProject": "Open case study",
+    "viewAll": "View all projects",
+    "repository": "View repository",
+    "back": "Back to selected work",
+    "previous": "Previous project",
+    "next": "Next project",
+    "send": "Send message",
+    "retry": "Try again",
+    "print": "Print resume",
+    "openResume": "Open resume",
+    "openLab": "Enter the lab",
+    "downloadResume": "Download resume"
+  },
+  "theme": {
+    "label": "Theme",
+    "dark": "Dark",
+    "light": "Light",
+    "system": "System",
+    "select": "Choose theme"
+  },
+  "locale": {
+    "label": "Language",
+    "en": "English",
+    "ru": "Russian",
+    "uz": "Uzbek"
+  },
+  "hero": {
+    "eyebrow": "Full-stack · TypeScript & Rust · Web, desktop, robotics",
+    "title": "Building calm systems for complex ideas.",
+    "scroll": "Scroll to explore",
+    "scene": "Interactive liquid-metal sculpture"
+  },
+  "sections": {
+    "about": "About",
+    "stack": "Technology stack",
+    "experience": "Experience",
+    "projects": "Selected work",
+    "education": "Education",
+    "certificates": "Certificates",
+    "contact": "Contact"
+  },
+  "about": {
+    "intro": "A practical full-stack developer learning toward intelligent, dependable products.",
+    "principle": "Make the system clear. Make the interface feel inevitable."
+  },
+  "stack": {
+    "intro": "A working map of tools, languages, and systems in active practice.",
+    "learning": "Learning"
+  },
+  "experience": {
+    "intro": "Recent environments, responsibilities, and technical practice."
+  },
+  "projects": {
+    "intro": "Selected work across backend systems, interfaces, integrations, and experiments.",
+    "empty": "Selected work will appear here soon.",
+    "all": "All projects",
+    "filterLabel": "Filter projects",
+    "caseStudy": "Case study"
+  },
+  "education": {
+    "intro": "Formal study and focused programs that shaped the practice."
+  },
+  "certificates": {
+    "intro": "Verified learning and credentials supplied by the owner."
+  },
+  "contact": {
+    "intro": "Have a thoughtful product, system, or experiment in mind? Send a message or use a direct channel.",
+    "direct": "Direct channels",
+    "formTitle": "Send a message",
+    "response": "WALL-E will route your message through the secure server channel."
+  },
+  "pages": {
+    "about": {
+      "title": "About",
+      "intro": "A closer view of the person, practice, and direction behind the work."
+    },
+    "skills": {
+      "title": "Skills",
+      "intro": "A transparent map of active practice and current learning."
+    },
+    "projects": {
+      "title": "Projects",
+      "intro": "Projects supplied from the owner’s working archive."
+    },
+    "experience": {
+      "title": "Experience",
+      "intro": "Professional environments and responsibilities supplied by the owner."
+    },
+    "education": {
+      "title": "Education",
+      "intro": "Study, courses, and continuing development."
+    },
+    "lab": {
+      "title": "Creative Lab",
+      "intro": "Small interactive studies made for this portfolio, separate from professional project history."
+    },
+    "resume": {
+      "title": "Resume",
+      "intro": "A print-ready view of the owner’s current professional record."
+    },
+    "contact": {
+      "title": "Contact",
+      "intro": "Choose a direct channel or send a considered message."
+    }
+  },
+  "proficiency": {
+    "learning": "Learning",
+    "familiar": "Familiar",
+    "proficient": "Proficient",
+    "advanced": "Advanced",
+    "unspecified": "Practice"
+  },
+  "lab": {
+    "liquid": "Liquid intelligence",
+    "particles": "Digital universe",
+    "magnetic": "Magnetic field",
+    "note": "These are portfolio experiments, not claims about shipped client work.",
+    "reduced": "Motion is reduced for this preference."
+  },
+  "resume": {
+    "summary": "Summary",
+    "skills": "Skills",
+    "experience": "Experience",
+    "education": "Education",
+    "projects": "Projects",
+    "languages": "Languages",
+    "noDownload": "No downloadable resume file has been supplied.",
+    "printHint": "Use your browser’s print dialog to save this page as PDF."
+  },
+  "caseStudy": {
+    "overview": "Overview",
+    "technologies": "Technologies",
+    "related": "Related projects",
+    "previous": "Previous",
+    "next": "Next",
+    "noRepository": "No repository supplied.",
+    "highlights": "Highlights"
+  },
+  "social": {
+    "telegram": "Telegram",
+    "phone": "Phone",
+    "github": "GitHub",
+    "linkedin": "LinkedIn",
+    "max": "MAX"
+  },
+  "form": {
+    "name": "Name",
+    "email": "Email",
+    "subject": "Subject",
+    "message": "Message",
+    "namePlaceholder": "Your name",
+    "emailPlaceholder": "you@example.com",
+    "subjectPlaceholder": "What are you building?",
+    "messagePlaceholder": "A little context helps.",
+    "required": "This field is required.",
+    "invalidEmail": "Enter a valid email address.",
+    "shortMessage": "Add at least 20 characters so the message has useful context.",
+    "tooLong": "This field is too long.",
+    "sending": "Sending…",
+    "success": "Message sent successfully.",
+    "validationError": "Please check the highlighted fields.",
+    "rateLimited": "Please wait a moment before trying again.",
+    "serverError": "The message could not be sent. Please try again or use a direct channel.",
+    "networkError": "The connection failed. Please try again.",
+    "privacy": "Your message is used only to respond to this conversation."
+  },
+  "status": {
+    "learning": "Learning"
+  },
+  "notFound": {
+    "eyebrow": "404 / route not found",
+    "title": "This path is not part of the map.",
+    "description": "The page may have moved, or the link may be incomplete.",
+    "home": "Return home"
+  },
+  "footer": {
+    "closing": "Quiet systems. Useful interfaces. Room to think.",
+    "rights": "All rights reserved."
+  }
+}

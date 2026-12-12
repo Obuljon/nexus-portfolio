@@ -39,3 +39,10 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# env template has no secrets; real values live in .env.local
+!.env.example
+
+# browser-test artifacts (screenshots, snapshots)
+/output/
+/.playwright-cli/

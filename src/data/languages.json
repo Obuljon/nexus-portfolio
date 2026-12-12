@@ -1,0 +1,26 @@
+[
+  {
+    "name": {
+      "en": "English",
+      "ru": "Английский",
+      "uz": "Ingliz tili"
+    },
+    "level": {
+      "en": "Fluent",
+      "ru": "Свободное владение",
+      "uz": "Erkin"
+    }
+  },
+  {
+    "name": {
+      "en": "Uzbek",
+      "ru": "Узбекский",
+      "uz": "O‘zbek tili"
+    },
+    "level": {
+      "en": "Native",
+      "ru": "Родной",
+      "uz": "Ona tili"
+    }
+  }
+]

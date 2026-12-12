@@ -1,0 +1,72 @@
+{
+  "title": {
+    "en": "Obiljon Rakhimov — Full-Stack Developer (TypeScript & Rust)",
+    "ru": "Obiljon Rakhimov — Full-Stack разработчик (TypeScript и Rust)",
+    "uz": "Obiljon Rakhimov — Full-Stack dasturchi (TypeScript va Rust)"
+  },
+  "description": {
+    "en": "Portfolio of Obiljon Rakhimov, a full-stack developer from Urganch, Uzbekistan, building web, desktop and robotics software with TypeScript, React, Next.js, NestJS and Rust.",
+    "ru": "Портфолио Obiljon Rakhimov — full-stack разработчика из Ургенча (Узбекистан): веб-, десктоп- и робототехническое ПО на TypeScript, React, Next.js, NestJS и Rust.",
+    "uz": "Obiljon Rakhimov portfoliosi — Urganchlik full-stack dasturchi: TypeScript, React, Next.js, NestJS va Rust’da veb, desktop va robototexnika dasturlari."
+  },
+  "siteUrl": "http://obiljondev.org.uz",
+  "keywords": [
+    "Obiljon Rakhimov",
+    "full-stack developer",
+    "TypeScript",
+    "Rust",
+    "React",
+    "Next.js",
+    "NestJS",
+    "Axum",
+    "Tauri",
+    "Uzbekistan",
+    "Urganch"
+  ],
+  "verification": {
+    "google": null,
+    "yandex": null
+  },
+  "pages": {
+    "about": {
+      "en": "About Obiljon Rakhimov: a full-stack developer working with TypeScript and Rust, focused on authentication, role-based access, WebSockets and layered backend design.",
+      "ru": "Об Obiljon Rakhimov: full-stack разработчик на TypeScript и Rust — аутентификация, ролевой доступ, WebSockets и многослойная архитектура бэкенда.",
+      "uz": "Obiljon Rakhimov haqida: TypeScript va Rust’da ishlovchi full-stack dasturchi — autentifikatsiya, rolga asoslangan kirish, WebSockets va qatlamli backend."
+    },
+    "skills": {
+      "en": "Technology stack of Obiljon Rakhimov: TypeScript, Rust, React, Next.js, NestJS, Axum, Actix-web, Tauri, PostgreSQL, Redis, Docker and more.",
+      "ru": "Технологический стек Obiljon Rakhimov: TypeScript, Rust, React, Next.js, NestJS, Axum, Actix-web, Tauri, PostgreSQL, Redis, Docker и другие.",
+      "uz": "Obiljon Rakhimov texnologiyalari: TypeScript, Rust, React, Next.js, NestJS, Axum, Actix-web, Tauri, PostgreSQL, Redis, Docker va boshqalar."
+    },
+    "projects": {
+      "en": "Projects by Obiljon Rakhimov: a local-first messaging desktop app, an autonomous cleaning robot platform, a Rust chat backend, an online market and a secure document SaaS.",
+      "ru": "Проекты Obiljon Rakhimov: локальное десктоп-приложение для мессенджеров, платформа робота-уборщика, чат-бэкенд на Rust, онлайн-маркет и SaaS для документов.",
+      "uz": "Obiljon Rakhimov loyihalari: messenjer desktop ilovasi, avtonom tozalovchi robot platformasi, Rust chat backend, onlayn market va hujjatlar uchun SaaS."
+    },
+    "experience": {
+      "en": "Work experience of Obiljon Rakhimov: trainee in the AI Software Team at AI Softwares Uzbekistan and intern at Appx Group.",
+      "ru": "Опыт работы Obiljon Rakhimov: стажёр команды ИИ в AI Softwares Uzbekistan и стажёр в Appx Group.",
+      "uz": "Obiljon Rakhimov ish tajribasi: AI Softwares Uzbekistan’da AI jamoasi stajyori va Appx Group’da stajyor."
+    },
+    "education": {
+      "en": "Education of Obiljon Rakhimov: B.Sc. in Telecommunications at Urganch State University, frontend and backend development programs.",
+      "ru": "Образование Obiljon Rakhimov: бакалавриат по телекоммуникациям в Ургенчском государственном университете, курсы фронтенд- и бэкенд-разработки.",
+      "uz": "Obiljon Rakhimov ta’limi: Urganch davlat universitetida telekommunikatsiya bakalavriati, frontend va backend dasturlash kurslari."
+    },
+    "lab": {
+      "en": "Creative Lab: interactive WebGL and motion studies built for the portfolio of Obiljon Rakhimov.",
+      "ru": "Creative Lab: интерактивные WebGL- и motion-эксперименты для портфолио Obiljon Rakhimov.",
+      "uz": "Ijodiy laboratoriya: Obiljon Rakhimov portfoliosi uchun interaktiv WebGL va animatsiya tajribalari."
+    },
+    "resume": {
+      "en": "Resume of Obiljon Rakhimov, full-stack developer (TypeScript & Rust). View online, print or download as PDF.",
+      "ru": "Резюме Obiljon Rakhimov, full-stack разработчика (TypeScript и Rust). Смотрите онлайн, печатайте или скачайте PDF.",
+      "uz": "Obiljon Rakhimov resumesi, full-stack dasturchi (TypeScript va Rust). Onlayn ko‘ring, chop eting yoki PDF yuklab oling."
+    },
+    "contact": {
+      "en": "Contact Obiljon Rakhimov, full-stack developer in Urganch, Uzbekistan: send a message or reach out via GitHub and LinkedIn.",
+      "ru": "Связаться с Obiljon Rakhimov, full-stack разработчиком из Ургенча: отправьте сообщение или напишите в GitHub и LinkedIn.",
+      "uz": "Obiljon Rakhimov bilan bog‘lanish: xabar yuboring yoki GitHub va LinkedIn orqali yozing."
+    }
+  }
+}

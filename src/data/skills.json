@@ -1,0 +1,258 @@
+[
+  {
+    "id": "languages",
+    "title": {
+      "en": "Languages",
+      "ru": "Языки",
+      "uz": "Tillar"
+    },
+    "items": [
+      {
+        "name": "TypeScript",
+        "status": null
+      },
+      {
+        "name": "JavaScript",
+        "status": null
+      },
+      {
+        "name": "Rust",
+        "status": null
+      },
+      {
+        "name": "Python",
+        "status": null
+      },
+      {
+        "name": "SQL",
+        "status": null
+      }
+    ]
+  },
+  {
+    "id": "frontend",
+    "title": {
+      "en": "Frontend",
+      "ru": "Фронтенд",
+      "uz": "Frontend"
+    },
+    "items": [
+      {
+        "name": "React 19",
+        "status": null
+      },
+      {
+        "name": "Next.js 16",
+        "status": null
+      },
+      {
+        "name": "TanStack Router / Query / Form",
+        "status": null
+      },
+      {
+        "name": "Redux Toolkit",
+        "status": null
+      },
+      {
+        "name": "Tailwind CSS",
+        "status": null
+      },
+      {
+        "name": "shadcn/ui",
+        "status": null
+      },
+      {
+        "name": "Zod",
+        "status": null
+      },
+      {
+        "name": "React Hook Form",
+        "status": null
+      }
+    ]
+  },
+  {
+    "id": "backend",
+    "title": {
+      "en": "Backend",
+      "ru": "Бэкенд",
+      "uz": "Backend"
+    },
+    "items": [
+      {
+        "name": "NestJS",
+        "status": null
+      },
+      {
+        "name": "Node.js",
+        "status": null
+      },
+      {
+        "name": "Bun",
+        "status": null
+      },
+      {
+        "name": "Axum",
+        "status": null
+      },
+      {
+        "name": "Actix-web",
+        "status": null
+      },
+      {
+        "name": "SQLx",
+        "status": null
+      },
+      {
+        "name": "Tokio",
+        "status": null
+      },
+      {
+        "name": "REST",
+        "status": null
+      },
+      {
+        "name": "WebSockets",
+        "status": null
+      },
+      {
+        "name": "JWT",
+        "status": null
+      },
+      {
+        "name": "RBAC",
+        "status": null
+      },
+      {
+        "name": "Swagger",
+        "status": null
+      }
+    ]
+  },
+  {
+    "id": "desktop",
+    "title": {
+      "en": "Desktop",
+      "ru": "Десктоп",
+      "uz": "Desktop"
+    },
+    "items": [
+      {
+        "name": "Tauri 2",
+        "status": null
+      }
+    ]
+  },
+  {
+    "id": "data",
+    "title": {
+      "en": "Data",
+      "ru": "Данные",
+      "uz": "Ma’lumotlar"
+    },
+    "items": [
+      {
+        "name": "PostgreSQL",
+        "status": null
+      },
+      {
+        "name": "MongoDB",
+        "status": null
+      },
+      {
+        "name": "MySQL",
+        "status": null
+      },
+      {
+        "name": "Redis",
+        "status": null
+      },
+      {
+        "name": "SQLite (SQLCipher)",
+        "status": null
+      }
+    ]
+  },
+  {
+    "id": "devops",
+    "title": {
+      "en": "DevOps",
+      "ru": "DevOps",
+      "uz": "DevOps"
+    },
+    "items": [
+      {
+        "name": "Docker",
+        "status": null
+      },
+      {
+        "name": "Nginx",
+        "status": null
+      },
+      {
+        "name": "GitHub Actions (CI)",
+        "status": null
+      },
+      {
+        "name": "Linux (Ubuntu)",
+        "status": null
+      },
+      {
+        "name": "Git",
+        "status": null
+      }
+    ]
+  },
+  {
+    "id": "ai-tools",
+    "title": {
+      "en": "AI tools",
+      "ru": "ИИ-инструменты",
+      "uz": "AI vositalari"
+    },
+    "items": [
+      {
+        "name": "Claude Code",
+        "status": null
+      },
+      {
+        "name": "OpenAI Codex",
+        "status": null
+      },
+      {
+        "name": "Claude",
+        "status": null
+      },
+      {
+        "name": "ChatGPT",
+        "status": null
+      }
+    ]
+  },
+  {
+    "id": "learning",
+    "title": {
+      "en": "Currently learning: LLM application development",
+      "ru": "Сейчас изучаю: разработка LLM-приложений",
+      "uz": "Hozir o‘rganyapman: LLM ilovalarini ishlab chiqish"
+    },
+    "items": [
+      {
+        "name": "Prompt design",
+        "status": "learning"
+      },
+      {
+        "name": "Tool calling",
+        "status": "learning"
+      },
+      {
+        "name": "AI agents",
+        "status": "learning"
+      },
+      {
+        "name": "Model APIs (OpenAI, Anthropic) in Node.js and Rust",
+        "status": "learning"
+      }
+    ]
+  }
+]

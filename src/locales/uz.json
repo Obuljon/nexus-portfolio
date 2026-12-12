@@ -1,0 +1,199 @@
+{
+  "nav": {
+    "home": "Bosh sahifa",
+    "about": "Men haqimda",
+    "skills": "Ko‘nikmalar",
+    "stack": "Stek",
+    "experience": "Tajriba",
+    "projects": "Loyihalar",
+    "education": "Ta’lim",
+    "lab": "Ijodiy laboratoriya",
+    "resume": "Resume",
+    "contact": "Aloqa",
+    "menu": "Navigatsiyani ochish",
+    "close": "Navigatsiyani yopish",
+    "skip": "Asosiy mazmunga o‘tish"
+  },
+  "actions": {
+    "explore": "Tanlangan ishlarni ko‘rish",
+    "contact": "Suhbatni boshlash",
+    "viewProject": "Keysni ochish",
+    "viewAll": "Barcha loyihalar",
+    "repository": "Repozitoriyni ko‘rish",
+    "back": "Tanlangan ishlarga qaytish",
+    "previous": "Avvalgi loyiha",
+    "next": "Keyingi loyiha",
+    "send": "Xabar yuborish",
+    "retry": "Qayta urinib ko‘rish",
+    "print": "Resumeni chop etish",
+    "openResume": "Resumeni ochish",
+    "openLab": "Laboratoriyaga kirish",
+    "downloadResume": "Resumeni yuklab olish"
+  },
+  "theme": {
+    "label": "Mavzu",
+    "dark": "To‘q",
+    "light": "Yorug‘",
+    "system": "Tizim",
+    "select": "Mavzuni tanlash"
+  },
+  "locale": {
+    "label": "Til",
+    "en": "Inglizcha",
+    "ru": "Ruscha",
+    "uz": "O‘zbekcha"
+  },
+  "hero": {
+    "eyebrow": "Full-stack · TypeScript va Rust · veb, desktop, robototexnika",
+    "title": "Murakkab g‘oyalar uchun sokin tizimlar yarataman.",
+    "scroll": "Tadqiq qilish uchun aylantiring",
+    "scene": "Interaktiv suyuq metall haykal"
+  },
+  "sections": {
+    "about": "Men haqimda",
+    "stack": "Texnologik stek",
+    "experience": "Tajriba",
+    "projects": "Tanlangan ishlar",
+    "education": "Ta’lim",
+    "certificates": "Sertifikatlar",
+    "contact": "Aloqa"
+  },
+  "about": {
+    "intro": "Aqlli va ishonchli mahsulotlar yo‘nalishida rivojlanayotgan amaliy full-stack dasturchi.",
+    "principle": "Tizimni aniq qilish. Interfeysni tabiiy his qildirish."
+  },
+  "stack": {
+    "intro": "Faol o‘rganilayotgan vositalar, tillar va tizimlarning ishchi xaritasi.",
+    "learning": "O‘rganilmoqda"
+  },
+  "experience": {
+    "intro": "So‘nggi muhitlar, mas’uliyatlar va texnik amaliyot."
+  },
+  "projects": {
+    "intro": "Backend tizimlar, interfeyslar, integratsiyalar va tajribalar bo‘yicha tanlangan ishlar.",
+    "empty": "Tanlangan ishlar tez orada shu yerda paydo bo‘ladi.",
+    "all": "Barcha loyihalar",
+    "filterLabel": "Loyihalarni filtrlash",
+    "caseStudy": "Keys"
+  },
+  "education": {
+    "intro": "Amaliyotni shakllantirgan ta’lim va yo‘naltirilgan dasturlar."
+  },
+  "certificates": {
+    "intro": "Egasi tomonidan kiritilgan tasdiqlangan ta’lim va sertifikatlar."
+  },
+  "contact": {
+    "intro": "Muhokama qilishga arziydigan mahsulot, tizim yoki tajriba bormi? Xabar yuboring yoki bevosita kanalni tanlang.",
+    "direct": "Bevosita kanallar",
+    "formTitle": "Xabar yuborish",
+    "response": "WALL-E xabaringizni xavfsiz server kanali orqali yetkazadi."
+  },
+  "pages": {
+    "about": {
+      "title": "Men haqimda",
+      "intro": "Ish ortidagi inson, amaliyot va yo‘nalishga yaqinroq nazar."
+    },
+    "skills": {
+      "title": "Ko‘nikmalar",
+      "intro": "Faol amaliyot va hozirgi o‘rganish yo‘nalishlarining shaffof xaritasi."
+    },
+    "projects": {
+      "title": "Loyihalar",
+      "intro": "Egasi ish arxividan taqdim etilgan loyihalar."
+    },
+    "experience": {
+      "title": "Tajriba",
+      "intro": "Egasi ko‘rsatgan professional muhit va mas’uliyatlar."
+    },
+    "education": {
+      "title": "Ta’lim",
+      "intro": "O‘qish, kurslar va davomiy rivojlanish."
+    },
+    "lab": {
+      "title": "Ijodiy laboratoriya",
+      "intro": "Ushbu portfolio uchun yaratilgan kichik interaktiv tajribalar; professional loyihalar tarixidan alohida."
+    },
+    "resume": {
+      "title": "Resume",
+      "intro": "Egasi professional yozuvining chop etishga tayyor ko‘rinishi."
+    },
+    "contact": {
+      "title": "Aloqa",
+      "intro": "Bevosita kanalni tanlang yoki xabar yuboring."
+    }
+  },
+  "proficiency": {
+    "learning": "O‘rganilmoqda",
+    "familiar": "Tanish",
+    "proficient": "Ishonchli",
+    "advanced": "Yuqori",
+    "unspecified": "Amaliyot"
+  },
+  "lab": {
+    "liquid": "Suyuq intellekt",
+    "particles": "Raqamli koinot",
+    "magnetic": "Magnit maydon",
+    "note": "Bular portfolioga xos tajribalar, chiqarilgan mijoz ishlari haqidagi da’vo emas.",
+    "reduced": "Bu sozlama uchun harakat kamaytirildi."
+  },
+  "resume": {
+    "summary": "Qisqacha profil",
+    "skills": "Ko‘nikmalar",
+    "experience": "Tajriba",
+    "education": "Ta’lim",
+    "projects": "Loyihalar",
+    "languages": "Tillar",
+    "noDownload": "Yuklab olinadigan resume fayli berilmagan.",
+    "printHint": "Sahifani PDF sifatida saqlash uchun brauzer chop etish oynasidan foydalaning."
+  },
+  "caseStudy": {
+    "overview": "Umumiy ko‘rinish",
+    "technologies": "Texnologiyalar",
+    "related": "Bog‘liq loyihalar",
+    "previous": "Avvalgi",
+    "next": "Keyingi",
+    "noRepository": "Repozitoriy ko‘rsatilmagan.",
+    "highlights": "Asosiy jihatlar"
+  },
+  "social": {
+    "telegram": "Telegram",
+    "phone": "Telefon",
+    "github": "GitHub",
+    "linkedin": "LinkedIn",
+    "max": "MAX"
+  },
+  "form": {
+    "name": "Ism",
+    "email": "Email",
+    "subject": "Mavzu",
+    "message": "Xabar",
+    "namePlaceholder": "Ismingiz",
+    "emailPlaceholder": "you@example.com",
+    "subjectPlaceholder": "Nima yaratyapsiz?",
+    "messagePlaceholder": "Qisqa kontekst yordam beradi.",
+    "required": "Bu maydonni to‘ldiring.",
+    "invalidEmail": "To‘g‘ri email manzilini kiriting.",
+    "shortMessage": "Xabar mazmunli bo‘lishi uchun kamida 20 ta belgi kiriting.",
+    "tooLong": "Bu maydon juda uzun.",
+    "sending": "Yuborilmoqda…",
+    "success": "Xabar muvaffaqiyatli yuborildi.",
+    "validationError": "Ajratilgan maydonlarni tekshiring.",
+    "rateLimited": "Qayta urinishdan oldin biroz kuting.",
+    "serverError": "Xabar yuborilmadi. Qayta urinib ko‘ring yoki bevosita kanaldan foydalaning.",
+    "networkError": "Ulanish amalga oshmadi. Qayta urinib ko‘ring.",
+    "privacy": "Xabaringiz faqat ushbu suhbatga javob berish uchun ishlatiladi."
+  },
+  "status": {
+    "learning": "O‘rganilmoqda"
+  },
+  "notFound": {
+    "eyebrow": "404 / yo‘nalish topilmadi",
+    "title": "Bu yo‘l xaritada yo‘q.",
+    "description": "Sahifa ko‘chirilgan yoki havola to‘liq emas.",
+    "home": "Bosh sahifaga qaytish"
+  },
+  "footer": {
+    "closing": "Sokin tizimlar. Foydali interfeyslar. Fikrlash uchun joy.",
+    "rights": "Barcha huquqlar himoyalangan."
+  }
+}

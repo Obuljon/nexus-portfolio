@@ -1,0 +1,29 @@
+[
+  {
+    "institution": "Urganch State University",
+    "period": "2020–2026",
+    "title": {
+      "en": "B.Sc. Telecommunications",
+      "ru": "Бакалавр: телекоммуникации",
+      "uz": "Telekommunikatsiya bakalavri"
+    }
+  },
+  {
+    "institution": "Al-Xorazmiy Vorislari",
+    "period": "2025",
+    "title": {
+      "en": "Frontend Development (Mid-Level)",
+      "ru": "Фронтенд-разработка (Middle)",
+      "uz": "Frontend dasturlash (o‘rta daraja)"
+    }
+  },
+  {
+    "institution": "IT Park Uzbekistan",
+    "period": "2022",
+    "title": {
+      "en": "Backend Development",
+      "ru": "Бэкенд-разработка",
+      "uz": "Backend dasturlash"
+    }
+  }
+]

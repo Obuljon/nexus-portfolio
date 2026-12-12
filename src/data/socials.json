@@ -1,0 +1,27 @@
+[
+  {
+    "type": "github",
+    "url": "https://github.com/Obuljon",
+    "enabled": true
+  },
+  {
+    "type": "linkedin",
+    "url": "https://linkedin.com/in/obul-rakhim-3b293a26b",
+    "enabled": true
+  },
+  {
+    "type": "telegram",
+    "url": null,
+    "enabled": false
+  },
+  {
+    "type": "phone",
+    "url": null,
+    "enabled": false
+  },
+  {
+    "type": "max",
+    "url": null,
+    "enabled": false
+  }
+]

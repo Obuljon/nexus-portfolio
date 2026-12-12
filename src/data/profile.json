@@ -1,0 +1,19 @@
+{
+  "name": "Obiljon Rakhimov",
+  "role": {
+    "en": "Full-Stack Developer",
+    "ru": "Full-Stack разработчик",
+    "uz": "Full-Stack dasturchi"
+  },
+  "location": {
+    "en": "Urganch, Uzbekistan",
+    "ru": "Ургенч, Узбекистан",
+    "uz": "Urganch, O‘zbekiston"
+  },
+  "bio": {
+    "en": "Full-stack developer building web, desktop and robotics software with TypeScript and Rust. I plan architecture and specs with Claude and ChatGPT, implement with Claude Code and Codex, and review every line of generated code before it ships. Strong in authentication, role-based access, real-time WebSockets and layered backend design.",
+    "ru": "Full-stack разработчик: создаю веб-, десктоп- и робототехническое ПО на TypeScript и Rust. Планирую архитектуру и спецификации с Claude и ChatGPT, реализую с Claude Code и Codex и проверяю каждую строку сгенерированного кода перед релизом. Сильные стороны — аутентификация, ролевой доступ, WebSockets в реальном времени и многослойная архитектура бэкенда.",
+    "uz": "TypeScript va Rust yordamida veb, desktop va robototexnika dasturlarini yarataman. Arxitektura va spetsifikatsiyalarni Claude va ChatGPT bilan rejalashtiraman, Claude Code va Codex bilan amalga oshiraman va generatsiya qilingan har bir qatorni chiqarishdan oldin tekshiraman. Kuchli tomonlarim: autentifikatsiya, rolga asoslangan kirish, real vaqtli WebSockets va qatlamli backend dizayni."
+  },
+  "resumeFile": "/resume/obiljon-rakhimov-resume.pdf"
+}

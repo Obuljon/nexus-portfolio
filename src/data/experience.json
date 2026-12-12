@@ -1,0 +1,30 @@
+[
+  {
+    "company": "AI Softwares Uzbekistan",
+    "period": "2024 – present",
+    "role": {
+      "en": "Trainee — AI Software Team",
+      "ru": "Стажёр — команда ИИ-разработки",
+      "uz": "Stajyor — AI dasturlari jamoasi"
+    },
+    "description": {
+      "en": "Built REST APIs in Rust (Actix-web) with JWT auth and full CRUD on PostgreSQL, with Redis caching. Built Next.js interfaces with Zod validation, custom React hooks, shadcn/ui and Chart.js dashboards. Worked on a NATS-based microservices chat backend, containerized with Docker.",
+      "ru": "Создавал REST API на Rust (Actix-web) с JWT-аутентификацией и полным CRUD на PostgreSQL с кешированием в Redis. Делал интерфейсы на Next.js с валидацией Zod, собственными React-хуками, shadcn/ui и дашбордами Chart.js. Работал над чат-бэкендом на микросервисах NATS, контейнеризированным в Docker.",
+      "uz": "Rust (Actix-web) da JWT autentifikatsiya va PostgreSQL’da to‘liq CRUD’ga ega, Redis keshli REST API’lar yaratdim. Zod validatsiyasi, maxsus React hooklar, shadcn/ui va Chart.js panellari bilan Next.js interfeyslarini qurdim. Docker’da konteynerlangan, NATS’ga asoslangan mikroservisli chat backend ustida ishladim."
+    }
+  },
+  {
+    "company": "Appx Group",
+    "period": "2023–2024",
+    "role": {
+      "en": "Intern",
+      "ru": "Стажёр",
+      "uz": "Stajyor"
+    },
+    "description": {
+      "en": "Contributed to web applications in JavaScript, HTML and CSS; took part in code reviews on GitHub.",
+      "ru": "Участвовал в разработке веб-приложений на JavaScript, HTML и CSS; принимал участие в код-ревью на GitHub.",
+      "uz": "JavaScript, HTML va CSS’dagi veb-ilovalar ishlab chiqishda qatnashdim; GitHub’da kod tekshiruvlarida ishtirok etdim."
+    }
+  }
+]

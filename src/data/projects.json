@@ -1,0 +1,412 @@
+[
+  {
+    "slug": "wall-e-messaging",
+    "title": {
+      "en": "WALL-E: Local-First Messaging Desktop App",
+      "ru": "WALL-E: локальное десктоп-приложение для мессенджеров",
+      "uz": "WALL-E: lokal ishlovchi messenjer desktop ilovasi"
+    },
+    "description": {
+      "en": "A cross-platform desktop app (Windows, macOS, Linux) that brings Telegram and other messengers into one inbox, with user-approved AI replies.",
+      "ru": "Кроссплатформенное десктоп-приложение (Windows, macOS, Linux), объединяющее Telegram и другие мессенджеры в один inbox с ИИ-ответами, которые подтверждает пользователь.",
+      "uz": "Telegram va boshqa messenjerlarni bitta inboxga jamlaydigan, AI javoblarini foydalanuvchi tasdiqlaydigan kross-platforma desktop ilova (Windows, macOS, Linux)."
+    },
+    "technologies": [
+      "Rust",
+      "Tauri 2",
+      "React",
+      "TypeScript",
+      "Bun",
+      "SQLCipher",
+      "GitHub Actions"
+    ],
+    "repository": "https://github.com/Obuljon/message-control-agent",
+    "media": [],
+    "visible": true,
+    "featured": true,
+    "order": 1,
+    "artwork": "core",
+    "highlights": [
+      {
+        "en": "Split the Rust workspace into core, runtime, platform and storage crates, with pluggable messenger and AI adapters.",
+        "ru": "Разделил Rust workspace на крейты core, runtime, platform и storage с подключаемыми адаптерами мессенджеров и ИИ.",
+        "uz": "Rust workspace’ni core, runtime, platform va storage crate’larga ajratdim; messenjer va AI adapterlari ulanadigan qilib qurildi."
+      },
+      {
+        "en": "Encrypted local storage with SQLCipher and the OS keyring.",
+        "ru": "Зашифрованное локальное хранилище на SQLCipher и системном keyring.",
+        "uz": "SQLCipher va OS keyring yordamida shifrlangan lokal saqlash."
+      },
+      {
+        "en": "GitHub Actions CI on Linux, macOS and Windows: secret scanning, rustfmt, clippy, tests, lint, typecheck and build, with Cargo and Bun caching.",
+        "ru": "CI на GitHub Actions для Linux, macOS и Windows: поиск секретов, rustfmt, clippy, тесты, lint, typecheck и сборка с кешированием Cargo и Bun.",
+        "uz": "Linux, macOS va Windows uchun GitHub Actions CI: secret scanning, rustfmt, clippy, testlar, lint, typecheck va build, Cargo va Bun keshi bilan."
+      }
+    ]
+  },
+  {
+    "slug": "wall-e-robot",
+    "title": {
+      "en": "Wall-E: Autonomous Cleaning Robot Platform",
+      "ru": "Wall-E: платформа автономного робота-уборщика",
+      "uz": "Wall-E: avtonom tozalovchi robot platformasi"
+    },
+    "description": {
+      "en": "A monorepo with an Axum backend on PostgreSQL and Redis, a React + TanStack Router admin panel, and a Python robot client.",
+      "ru": "Монорепозиторий: бэкенд на Axum с PostgreSQL и Redis, админ-панель на React + TanStack Router и клиент робота на Python.",
+      "uz": "Monorepo: PostgreSQL va Redis’dagi Axum backend, React + TanStack Router admin paneli va Python’dagi robot klienti."
+    },
+    "technologies": [
+      "Rust",
+      "Axum",
+      "React",
+      "TanStack Router",
+      "Python",
+      "ROS 2",
+      "PostgreSQL",
+      "Redis",
+      "WebSockets"
+    ],
+    "repository": "https://github.com/Obuljon/wall-e-robot",
+    "media": [],
+    "visible": true,
+    "featured": true,
+    "order": 2,
+    "artwork": "lattice",
+    "highlights": [
+      {
+        "en": "Robot client streams multi-camera video over WebSockets and talks to a Raspberry Pi Pico over UART.",
+        "ru": "Клиент робота транслирует видео с нескольких камер через WebSockets и общается с Raspberry Pi Pico по UART.",
+        "uz": "Robot klienti bir nechta kameradan videoni WebSockets orqali uzatadi va Raspberry Pi Pico bilan UART orqali ishlaydi."
+      },
+      {
+        "en": "Added a ROS 2 drone module and a vision-mapping module.",
+        "ru": "Добавил модуль дрона на ROS 2 и модуль визуального картографирования.",
+        "uz": "ROS 2 dron moduli va vision-mapping modulini qo‘shdim."
+      }
+    ]
+  },
+  {
+    "slug": "chat-backend",
+    "title": {
+      "en": "Chat Backend",
+      "ru": "Бэкенд чата",
+      "uz": "Chat backend"
+    },
+    "description": {
+      "en": "A chat backend with a REST API and WebSocket messaging, built with Codex; every generated line was reviewed and tested by me.",
+      "ru": "Бэкенд чата с REST API и обменом сообщениями через WebSocket, созданный с помощью Codex; весь сгенерированный код я проверил и протестировал.",
+      "uz": "REST API va WebSocket xabarlariga ega chat backend; Codex yordamida yozilgan, barcha generatsiya qilingan kodni o‘zim tekshirib, test qildim."
+    },
+    "technologies": [
+      "Rust",
+      "Actix-web",
+      "PostgreSQL",
+      "SQLx",
+      "Redis",
+      "JWT",
+      "WebSockets"
+    ],
+    "repository": "https://github.com/Obuljon/chat-app-rust-backend",
+    "media": [],
+    "visible": true,
+    "featured": true,
+    "order": 3,
+    "artwork": "rings",
+    "highlights": [
+      {
+        "en": "JWT authentication with Argon2 password hashing.",
+        "ru": "JWT-аутентификация с хешированием паролей Argon2.",
+        "uz": "Argon2 parol xeshlash bilan JWT autentifikatsiya."
+      },
+      {
+        "en": "PostgreSQL via SQLx and Redis caching.",
+        "ru": "PostgreSQL через SQLx и кеширование в Redis.",
+        "uz": "SQLx orqali PostgreSQL va Redis keshlash."
+      }
+    ]
+  },
+  {
+    "slug": "online-market",
+    "title": {
+      "en": "Online Market",
+      "ru": "Онлайн-маркет",
+      "uz": "Onlayn market"
+    },
+    "description": {
+      "en": "An e-commerce system in three apps: a NestJS API, a Next.js storefront and a React admin panel.",
+      "ru": "E-commerce система из трёх приложений: API на NestJS, витрина на Next.js и админ-панель на React.",
+      "uz": "Uch ilovadan iborat e-commerce tizimi: NestJS API, Next.js do‘kon va React admin paneli."
+    },
+    "technologies": [
+      "NestJS",
+      "PostgreSQL",
+      "Next.js",
+      "React",
+      "Swagger",
+      "RBAC"
+    ],
+    "repository": null,
+    "media": [],
+    "visible": true,
+    "featured": true,
+    "order": 4,
+    "artwork": "crystal",
+    "highlights": [
+      {
+        "en": "API modules for products, orders, reviews, warehouse, support, email and SMS.",
+        "ru": "API-модули для товаров, заказов, отзывов, склада, поддержки, email и SMS.",
+        "uz": "Mahsulotlar, buyurtmalar, sharhlar, ombor, yordam, email va SMS uchun API modullari."
+      },
+      {
+        "en": "Role guards and Swagger documentation.",
+        "ru": "Проверка ролей (role guards) и документация Swagger.",
+        "uz": "Role guard’lar va Swagger hujjatlari."
+      }
+    ]
+  },
+  {
+    "slug": "black-paper",
+    "title": {
+      "en": "Black Paper",
+      "ru": "Black Paper",
+      "uz": "Black Paper"
+    },
+    "description": {
+      "en": "A SaaS for secure collaborative document filling: an Axum backend with auth, WebSockets and RBAC.",
+      "ru": "SaaS для безопасного совместного заполнения документов: бэкенд на Axum с авторизацией, WebSockets и RBAC.",
+      "uz": "Hujjatlarni xavfsiz birgalikda to‘ldirish uchun SaaS: autentifikatsiya, WebSockets va RBAC’ga ega Axum backend."
+    },
+    "technologies": [
+      "Rust",
+      "Axum",
+      "TanStack Start",
+      "Next.js",
+      "WebSockets",
+      "RBAC"
+    ],
+    "repository": null,
+    "media": [],
+    "visible": true,
+    "featured": false,
+    "order": 5,
+    "artwork": "helix",
+    "highlights": [
+      {
+        "en": "Multilingual landing page and app with dark and light themes.",
+        "ru": "Многоязычный лендинг и приложение с тёмной и светлой темами.",
+        "uz": "Ko‘p tilli landing sahifa va ilova, qorong‘i va yorug‘ mavzular bilan."
+      }
+    ]
+  },
+  {
+    "slug": "ecommerce",
+    "title": {
+      "en": "E-Commerce Backend API",
+      "ru": "API интернет-магазина",
+      "uz": "Internet-do‘kon backend API"
+    },
+    "description": {
+      "en": "Backend with four-role RBAC, JWT, role guards and Redis caching.",
+      "ru": "Бэкенд с четырьмя ролями RBAC, JWT, проверкой ролей и кешированием Redis.",
+      "uz": "To‘rt rolli RBAC, JWT, rol tekshiruvi va Redis keshlashga ega backend."
+    },
+    "technologies": [
+      "NestJS",
+      "Express.js",
+      "PostgreSQL",
+      "MySQL",
+      "MongoDB",
+      "Redis"
+    ],
+    "repository": null,
+    "media": [],
+    "visible": false,
+    "featured": false,
+    "order": 101,
+    "artwork": "core",
+    "highlights": []
+  },
+  {
+    "slug": "blog",
+    "title": {
+      "en": "Personal Blog",
+      "ru": "Личный блог",
+      "uz": "Shaxsiy blog"
+    },
+    "description": {
+      "en": "Full-stack blog with authentication, posts, comments, SSR and dynamic routing.",
+      "ru": "Full-stack блог с авторизацией, публикациями, комментариями, SSR и динамическими маршрутами.",
+      "uz": "Autentifikatsiya, postlar, izohlar, SSR va dinamik marshrutlarga ega blog."
+    },
+    "technologies": [
+      "NestJS",
+      "Next.js",
+      "Shadcn UI",
+      "Tailwind CSS"
+    ],
+    "repository": "https://github.com/Obuljon/blog",
+    "media": [],
+    "visible": false,
+    "featured": false,
+    "order": 102,
+    "artwork": "core",
+    "highlights": []
+  },
+  {
+    "slug": "tic-tac-toe",
+    "title": {
+      "en": "Tic-Tac-Toe",
+      "ru": "Крестики-нолики",
+      "uz": "X va O o‘yini"
+    },
+    "description": {
+      "en": "Responsive online game with win detection and turn management.",
+      "ru": "Адаптивная онлайн-игра с определением победителя и управлением ходами.",
+      "uz": "G‘olibni aniqlash va navbatlarni boshqarishga ega moslashuvchan onlayn o‘yin."
+    },
+    "technologies": [
+      "React.js",
+      "TypeScript"
+    ],
+    "repository": "https://github.com/Obuljon/onlinegame-backend",
+    "media": [],
+    "visible": false,
+    "featured": false,
+    "order": 103,
+    "artwork": "core",
+    "highlights": []
+  },
+  {
+    "slug": "image-bot",
+    "title": {
+      "en": "Image Telegram Bot",
+      "ru": "Telegram-бот для изображений",
+      "uz": "Rasmlar uchun Telegram bot"
+    },
+    "description": {
+      "en": "Image commands, processing and automated responses.",
+      "ru": "Команды для изображений, обработка и автоматические ответы.",
+      "uz": "Rasm buyruqlari, qayta ishlash va avtomatik javoblar."
+    },
+    "technologies": [
+      "NestJS",
+      "Telegram Bot API"
+    ],
+    "repository": null,
+    "media": [],
+    "visible": false,
+    "featured": false,
+    "order": 104,
+    "artwork": "core",
+    "highlights": []
+  },
+  {
+    "slug": "nats-chat",
+    "title": {
+      "en": "NATS Microservices Chat",
+      "ru": "Чат на микросервисах NATS",
+      "uz": "NATS mikroservisli chat"
+    },
+    "description": {
+      "en": "Training project with real-time messaging, Docker and Redis caching.",
+      "ru": "Учебный проект с обменом сообщениями в реальном времени, Docker и кешированием Redis.",
+      "uz": "Real vaqtli xabarlar, Docker va Redis keshlashga ega o‘quv loyihasi."
+    },
+    "technologies": [
+      "Node.js",
+      "React.js",
+      "NATS",
+      "Docker",
+      "Redis"
+    ],
+    "repository": "https://github.com/Obuljon/tanining-center",
+    "media": [],
+    "visible": false,
+    "featured": false,
+    "order": 105,
+    "artwork": "core",
+    "highlights": []
+  },
+  {
+    "slug": "rust-api",
+    "title": {
+      "en": "Rust REST API",
+      "ru": "REST API на Rust",
+      "uz": "Rust REST API"
+    },
+    "description": {
+      "en": "Practice REST API with JWT, CRUD and PostgreSQL.",
+      "ru": "Учебный REST API с JWT, CRUD и PostgreSQL.",
+      "uz": "JWT, CRUD va PostgreSQL bilan amaliy REST API."
+    },
+    "technologies": [
+      "Rust",
+      "Actix-web",
+      "PostgreSQL"
+    ],
+    "repository": null,
+    "media": [],
+    "visible": false,
+    "featured": false,
+    "order": 106,
+    "artwork": "core",
+    "highlights": []
+  },
+  {
+    "slug": "expense-tracker",
+    "title": {
+      "en": "Expense Tracker",
+      "ru": "Учёт расходов",
+      "uz": "Xarajatlar hisoblagichi"
+    },
+    "description": {
+      "en": "Full-stack transaction management with JWT authentication.",
+      "ru": "Full-stack управление транзакциями с JWT-аутентификацией.",
+      "uz": "JWT autentifikatsiyasi bilan tranzaksiyalarni boshqaruvchi full-stack ilova."
+    },
+    "technologies": [
+      "React.js",
+      "Node.js",
+      "Express.js",
+      "MongoDB"
+    ],
+    "repository": null,
+    "media": [],
+    "visible": false,
+    "featured": false,
+    "order": 107,
+    "artwork": "core",
+    "highlights": []
+  },
+  {
+    "slug": "portfolio",
+    "title": {
+      "en": "Personal Portfolio",
+      "ru": "Личное портфолио",
+      "uz": "Shaxsiy portfolio"
+    },
+    "description": {
+      "en": "Responsive website with an optimized build pipeline.",
+      "ru": "Адаптивный сайт с оптимизированной сборкой.",
+      "uz": "Optimallashtirilgan yig‘ish jarayoniga ega moslashuvchan sayt."
+    },
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Sass",
+      "Pug",
+      "Vite",
+      "Webpack",
+      "Gulp"
+    ],
+    "repository": null,
+    "media": [],
+    "visible": false,
+    "featured": false,
+    "order": 108,
+    "artwork": "core",
+    "highlights": []
+  }
+]
