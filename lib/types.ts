@@ -73,6 +73,8 @@ export type Seo = {
   title: LocalizedText;
   description: LocalizedText;
   siteUrl: string | null;
+  /** Other spellings of the owner's name, published as schema.org alternateName. */
+  alternateNames: string[];
   keywords: string[];
   verification: { google: string | null; yandex: string | null };
   pages: Partial<Record<SeoPageKey, LocalizedText>>;

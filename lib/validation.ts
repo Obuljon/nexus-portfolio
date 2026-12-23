@@ -101,6 +101,7 @@ export const seoSchema = z.object({
   description: localizedTextSchema,
   /** Public origin without a trailing slash, e.g. https://example.com; null until deployed. */
   siteUrl: z.string().url().refine((value) => !value.endsWith("/"), "siteUrl must not end with /").nullable(),
+  alternateNames: z.array(z.string().trim().min(1)),
   keywords: z.array(z.string().min(1)).default([]),
   verification: z.object({ google: z.string().min(1).nullable(), yandex: z.string().min(1).nullable() }).default({ google: null, yandex: null }),
   pages: z.partialRecord(z.enum(seoPageKeys), localizedTextSchema).default({}),

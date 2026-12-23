@@ -95,6 +95,7 @@ export function personJsonLd(locale: Locale, knowsAbout: string[], alumniOf: str
         "@type": "Person",
         "@id": seo.siteUrl ? `${seo.siteUrl}/#person` : undefined,
         name: profile.name,
+        alternateName: seo.alternateNames,
         jobTitle: getText(profile.role, locale),
         description: getText(profile.bio, locale),
         url: url ?? undefined,

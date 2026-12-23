@@ -12,7 +12,7 @@ The owner edits JSON only. Every locale-bearing field contains complete `en`, `r
 - `src/data/certificates.json`: optional owner-managed records; empty means the section is hidden.
 - `src/data/languages.json`: localized language names and levels.
 - `src/data/socials.json`: typed `telegram | phone | github | linkedin | max`, nullable URL, and `enabled`.
-- `src/data/seo.json`: localized title/description and optional canonical `siteUrl`.
+- `src/data/seo.json`: localized title/description and optional canonical `siteUrl`, and `alternateNames` (other spellings of the name for structured data).
 - `src/data/settings.json`: default locale, supported locales, theme modes, motion mode, cursor flag, sound flag, and owner-editable feature flags such as `features.creativeLab`.
 
 ## Contact contract

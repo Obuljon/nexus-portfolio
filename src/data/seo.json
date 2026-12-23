@@ -9,7 +9,8 @@
     "ru": "Портфолио Obiljon Rakhimov — full-stack разработчика из Ургенча (Узбекистан): веб-, десктоп- и робототехническое ПО на TypeScript, React, Next.js, NestJS и Rust.",
     "uz": "Obiljon Rakhimov portfoliosi — Urganchlik full-stack dasturchi: TypeScript, React, Next.js, NestJS va Rust’da veb, desktop va robototexnika dasturlari."
   },
-  "siteUrl": "http://obiljondev.org.uz",
+  "siteUrl": "https://obiljondev.org.uz",
+  "alternateNames": ["Obuljon Rakhimov", "Obiljon Raximov", "Obuljon", "obiljondev"],
   "keywords": [
     "Obiljon Rakhimov",
     "full-stack developer",
